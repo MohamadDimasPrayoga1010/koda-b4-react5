@@ -42,6 +42,6 @@ const RadioGroup = ({ label, name, options, register, error }) => {
       )}
     </div>
   );
-};
+}
 
 export default RadioGroup;
