@@ -38,6 +38,6 @@ const CheckboxGroup = ({ label, name, options, register }) => {
       </div>
     </div>
   );
-};
+}
 
 export default CheckboxGroup;
