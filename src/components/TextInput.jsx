@@ -41,6 +41,6 @@ const TextInput = ({
       </div>
     </div>
   );
-};
+}
 
 export default TextInput;
