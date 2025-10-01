@@ -51,6 +51,6 @@ const UseSurveyData = () => {
     clearData,
     deleteData,
   };
-};
+}
 
 export default UseSurveyData;
