@@ -30,6 +30,6 @@ const FormHeader = () => {
       </div>
     </div>
   );
-};
+}
 
 export default FormHeader;
