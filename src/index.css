@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+  @apply bg-gray-300;
+}
+
+.error{
+  @apply text-red-500 text-sm mt-2;
+}
